@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تأسيس الكيانات: من فكرة المغامرة إلى الشخصية الاعتبارية</title>
+<meta name="description" content="مقال توعوي متقدم حول مراحل تأسيس الشركات الأربع، وكيف يصوغ الغرض التجاري والعقد التأسيسي مسار الكيان الاقتصادي منذ لحظة ميلاده القانوني.">
+<meta name="author" content="عبدالفتاح قشطي">
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23081633'/%3E%3Cpath d='M15 62 L28 40 L40 55 L55 30 L70 48 L85 25' stroke='%234FD8C4' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<!-- Open Graph / LinkedIn / Facebook -->
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="تأسيس الكيانات: من فكرة المغامرة إلى الشخصية الاعتبارية">
+<meta property="og:description" content="قراءة توعوية متقدمة في مراحل تأسيس الشركة الأربع، وآليات صياغة الغرض التجاري والعقد التأسيسي — بقلم عبدالفتاح قشطي.">
+<meta property="og:image" content="og-cover-formation.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تأسيس الكيانات: من فكرة المغامرة إلى الشخصية الاعتبارية">
+<meta name="twitter:description" content="قراءة توعوية متقدمة في مراحل تأسيس الشركة الأربع، وآليات صياغة الغرض التجاري والعقد التأسيسي.">
+<meta name="twitter:image" content="og-cover-formation.png">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "تأسيس الكيانات: من فكرة المغامرة إلى الشخصية الاعتبارية",
+  "description": "مقال توعوي متقدم حول مراحل تأسيس الشركات الأربع، وكيف يصوغ الغرض التجاري والعقد التأسيسي مسار الكيان الاقتصادي منذ لحظة ميلاده القانوني.",
+  "author": {
+    "@type": "Person",
+    "name": "عبدالفتاح قشطي",
+    "jobTitle": "مطوّر نظم ورقابة مالية"
+  },
+  "inLanguage": "ar",
+  "about": ["Company Formation", "Corporate Governance", "Business Purpose", "Legal Personality", "Entrepreneurship"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg-deep:#050B1A;
+    --bg-primary:#081633;
+    --bg-panel:#0E2148;
+    --bg-panel-2:#122B5A;
+    --line:#1E3A66;
+    --text-primary:#E9EFFB;
+    --text-muted:#93A7CC;
+    --text-faint:#5D7299;
+    --signal:#4FD8C4;      /* الشخصية الاعتبارية / الكيان القائم */
+    --noise:#8C6FE0;       /* الفكرة قبل التقنين */
+    --gold:#D8B45C;        /* لمسة قيمة/تمييز */
+    --danger:#E0716F;
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    background:var(--bg-deep);
+    color:var(--text-primary);
+    font-family:'IBM Plex Sans Arabic', 'Tajawal', sans-serif;
+    line-height:1.9;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  ::selection{background:var(--signal); color:var(--bg-deep);}
+
+  a{color:var(--signal); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+
+  .container{
+    max-width:880px;
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  .bg-wash{
+    position:fixed; inset:0; z-index:-1;
+    background:
+      radial-gradient(1200px 600px at 15% -10%, rgba(79,216,196,0.10), transparent 60%),
+      radial-gradient(900px 500px at 100% 10%, rgba(140,111,224,0.12), transparent 55%),
+      linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-primary) 40%, var(--bg-deep) 100%);
+  }
+
+  header.hero{
+    padding:72px 0 56px;
+    border-bottom:1px solid var(--line);
+    position:relative;
+    overflow:hidden;
+  }
+
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px;
+    letter-spacing:.12em;
+    color:var(--signal);
+    background:rgba(79,216,196,0.08);
+    border:1px solid rgba(79,216,196,0.35);
+    padding:6px 14px;
+    border-radius:100px;
+    margin-bottom:28px;
+    direction:ltr;
+  }
+
+  h1.title{
+    font-family:'Tajawal', sans-serif;
+    font-weight:900;
+    font-size:clamp(32px, 5.2vw, 54px);
+    line-height:1.25;
+    letter-spacing:-.01em;
+    background:linear-gradient(90deg, #FFFFFF 0%, #C9DCF8 55%, var(--signal) 100%);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    margin-bottom:20px;
+  }
+
+  .subtitle{
+    color:var(--text-muted);
+    font-size:19px;
+    max-width:640px;
+    margin-bottom:36px;
+  }
+
+  .meta-row{
+    display:flex; flex-wrap:wrap; gap:22px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    color:var(--text-faint);
+    margin-bottom:44px;
+  }
+  .meta-row span b{color:var(--text-muted); font-weight:500;}
+
+  .wave-box{
+    background:var(--bg-panel);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:22px 22px 10px;
+  }
+  .wave-caption{
+    display:flex; justify-content:space-between;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11.5px;
+    color:var(--text-faint);
+    padding:10px 4px 4px;
+    direction:ltr;
+  }
+  .wave-caption .n{color:var(--noise);}
+  .wave-caption .s{color:var(--signal);}
+
+  section.taxonomy{padding:64px 0;}
+
+  .section-head{margin-bottom:40px;}
+  .section-label{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px; letter-spacing:.1em;
+    color:var(--gold);
+    text-transform:uppercase;
+    margin-bottom:12px;
+    direction:ltr;
+    text-align:right;
+  }
+  h2.section-title{
+    font-family:'Tajawal', sans-serif;
+    font-weight:800;
+    font-size:clamp(24px, 3.4vw, 34px);
+    color:#fff;
+  }
+  .section-intro{color:var(--text-muted); margin-top:14px; max-width:680px;}
+
+  .noise-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+  }
+  @media (max-width:680px){ .noise-grid{grid-template-columns:1fr;} }
+
+  .noise-card{
+    background:var(--bg-panel);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:26px 24px;
+    position:relative;
+    transition:border-color .2s ease, transform .2s ease;
+  }
+  .noise-card:hover{border-color:var(--noise); transform:translateY(-2px);}
+
+  .noise-card .tag{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    color:var(--noise);
+    letter-spacing:.08em;
+    direction:ltr;
+    display:block;
+    margin-bottom:10px;
+  }
+  .noise-card h3{
+    font-family:'Tajawal', sans-serif;
+    font-size:19px;
+    font-weight:700;
+    color:#fff;
+    margin-bottom:10px;
+  }
+  .noise-card p{color:var(--text-muted); font-size:15px;}
+  .noise-card .examples{
+    margin-top:14px; padding-top:14px;
+    border-top:1px dashed var(--line);
+    font-size:13.5px; color:var(--text-faint);
+  }
+  .noise-card .examples b{color:var(--text-muted); font-weight:600;}
+
+  article{padding:20px 0 64px;}
+
+  article section{
+    padding:44px 0;
+    border-top:1px solid var(--line);
+  }
+  article section:first-child{border-top:none;}
+
+  h2.h{
+    font-family:'Tajawal', sans-serif;
+    font-weight:800;
+    font-size:clamp(22px, 3vw, 28px);
+    color:#fff;
+    margin-bottom:20px;
+    display:flex; align-items:center; gap:12px;
+  }
+  h2.h .idx{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:14px;
+    color:var(--signal);
+    border:1px solid rgba(79,216,196,0.4);
+    border-radius:8px;
+    padding:4px 9px;
+    background:rgba(79,216,196,0.06);
+  }
+
+  h3.h3{
+    font-family:'Tajawal', sans-serif;
+    font-weight:700;
+    font-size:19px;
+    color:var(--text-primary);
+    margin:28px 0 12px;
+  }
+
+  p{color:#C9D5EC; margin-bottom:16px;}
+  p.lead{
+    font-size:18.5px;
+    color:var(--text-primary);
+  }
+
+  ul, ol{
+    margin:14px 0 20px 0;
+    padding-inline-start:22px;
+    color:#C9D5EC;
+  }
+  li{margin-bottom:9px;}
+  li::marker{color:var(--signal);}
+
+  strong{color:#fff; font-weight:600;}
+
+  blockquote{
+    border-inline-start:3px solid var(--gold);
+    background:rgba(216,180,92,0.06);
+    padding:16px 20px;
+    border-radius:0 10px 10px 0;
+    color:var(--text-primary);
+    font-size:16.5px;
+    margin:24px 0;
+  }
+
+  .callout{
+    background:var(--bg-panel);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:24px 26px;
+    margin:26px 0;
+  }
+  .callout .callout-title{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    color:var(--signal);
+    letter-spacing:.08em;
+    margin-bottom:10px;
+    direction:ltr;
+  }
+
+  .ltr-formula{
+    font-family:'IBM Plex Mono', monospace;
+    direction:ltr;
+    unicode-bidi:isolate;
+    color:var(--gold);
+  }
+  .formula-box{
+    font-family:'IBM Plex Mono', monospace;
+    direction:ltr;
+    unicode-bidi:isolate;
+    text-align:center;
+    font-size:19px;
+    color:var(--signal);
+    background:var(--bg-panel);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:16px;
+    margin:18px 0;
+  }
+
+  .divider-quote{
+    display:flex; align-items:center; gap:16px;
+    margin:36px 0;
+    color:var(--text-faint);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+  }
+  .divider-quote::before, .divider-quote::after{
+    content:''; flex:1; height:1px; background:var(--line);
+  }
+
+  table{
+    width:100%;
+    border-collapse:collapse;
+    margin:24px 0;
+    font-size:14.5px;
+    background:var(--bg-panel);
+    border-radius:12px;
+    overflow:hidden;
+  }
+  th, td{
+    padding:13px 16px;
+    text-align:right;
+    border-bottom:1px solid var(--line);
+  }
+  th{
+    background:var(--bg-panel-2);
+    color:var(--gold);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px;
+    letter-spacing:.04em;
+  }
+  td{color:var(--text-muted);}
+  tr:last-child td{border-bottom:none;}
+
+  .pillars{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14px;
+    margin:26px 0;
+  }
+  @media (max-width:680px){ .pillars{grid-template-columns:1fr;} }
+  .pillar{
+    background:var(--bg-panel);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:18px;
+    text-align:center;
+  }
+  .pillar .num{
+    font-family:'IBM Plex Mono', monospace;
+    color:var(--signal);
+    font-size:22px;
+    margin-bottom:6px;
+    display:block;
+  }
+  .pillar .lbl{font-size:13.5px; color:var(--text-muted);}
+
+  .summary-box{
+    background:linear-gradient(135deg, rgba(79,216,196,0.08), rgba(140,111,224,0.08));
+    border:1px solid rgba(79,216,196,0.3);
+    border-radius:18px;
+    padding:34px 30px;
+    margin-top:10px;
+  }
+
+  .refs{
+    list-style:none;
+    padding:0;
+    counter-reset:refcount;
+  }
+  .refs li{
+    counter-increment:refcount;
+    position:relative;
+    padding-inline-start:34px;
+    margin-bottom:14px;
+    color:var(--text-muted);
+    font-size:14.5px;
+  }
+  .refs li::before{
+    content:counter(refcount);
+    position:absolute;
+    right:0;
+    top:0;
+    font-family:'IBM Plex Mono', monospace;
+    color:var(--signal);
+    border:1px solid var(--line);
+    border-radius:6px;
+    width:22px; height:22px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:12px;
+  }
+  .refs li::marker{content:none;}
+
+  nav.toc{padding:0 0 8px;}
+  .toc-box{
+    background:var(--bg-panel);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:20px 22px;
+    margin-top:-26px;
+    position:relative;
+    z-index:2;
+  }
+  .toc-label{
+    display:block;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11.5px;
+    letter-spacing:.1em;
+    color:var(--gold);
+    margin-bottom:12px;
+    direction:ltr;
+    text-align:right;
+  }
+  .toc-list{
+    list-style:none;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:8px 22px;
+  }
+  @media (max-width:680px){ .toc-list{grid-template-columns:1fr;} }
+  .toc-list li{margin:0;}
+  .toc-list a{
+    display:flex; align-items:baseline; gap:8px;
+    color:var(--text-muted);
+    font-size:14px;
+    text-decoration:none;
+    padding:5px 0;
+    border-bottom:1px dashed transparent;
+    transition:color .15s ease, border-color .15s ease;
+  }
+  .toc-list a::before{
+    content:'—';
+    color:var(--signal);
+    flex-shrink:0;
+  }
+  .toc-list a:hover{color:var(--signal); border-color:var(--line);}
+
+  #back-to-top{
+    position:fixed;
+    bottom:26px;
+    left:26px;
+    width:46px; height:46px;
+    border-radius:50%;
+    background:var(--bg-panel-2);
+    border:1px solid var(--signal);
+    color:var(--signal);
+    display:flex; align-items:center; justify-content:center;
+    cursor:pointer;
+    opacity:0; pointer-events:none;
+    transform:translateY(8px);
+    transition:opacity .25s ease, transform .25s ease;
+    z-index:100;
+    font-size:20px;
+  }
+  #back-to-top.visible{opacity:1; pointer-events:auto; transform:translateY(0);}
+  #back-to-top:hover{background:var(--signal); color:var(--bg-deep);}
+
+  footer.site-footer{
+    background:#050d1f; color:#8b93a1; padding:44px 28px 34px; margin-top:0;
+    border-top:1px solid rgba(127,212,255,.2); font-size:13.5px;
+  }
+  footer.site-footer .f-inner{max-width:880px; margin:0 auto;}
+  footer.site-footer a{color:#D9E4F2;}
+  .footer-top{display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:24px; padding-bottom:24px;}
+  .footer-id{display:flex; align-items:center; gap:16px;}
+  .footer-photo{width:56px; height:56px; border-radius:50%; object-fit:cover; object-position:top center; border:1px solid rgba(127,212,255,.35); flex-shrink:0;}
+  .footer-id .footer-name{font-family:'Tajawal',sans-serif; font-size:20px; color:#eaf1fc; font-weight:700;}
+  .footer-id .footer-role{font-family:'IBM Plex Sans Arabic',sans-serif; font-size:12.5px; color:var(--signal); margin-top:5px; letter-spacing:.02em;}
+  .footer-id .footer-brand{font-size:13px; color:#9aa7ba; margin-top:10px;}
+  .footer-meta{text-align:left; font-family:'IBM Plex Sans Arabic',sans-serif; font-size:12px; color:#6d7889; line-height:2;}
+  .footer-meta .dot{color:var(--signal); margin-left:6px;}
+  .footer-rule{border-top:1px solid rgba(127,212,255,.18); padding-top:18px; font-size:12px; color:#5f6878; text-align:center;}
+  @media (max-width:760px){
+    .footer-top{flex-direction:column;}
+    .footer-meta{text-align:right;}
+  }
+
+  @media (max-width:600px){
+    body{font-size:16px;}
+    .container{padding:0 20px;}
+  }
+</style>
+</head>
+<body>
+<div class="bg-wash"></div>
+
+<header class="hero">
+  <div class="container">
+    <span class="eyebrow">COMPANY FORMATION &amp; LEGAL GOVERNANCE</span>
+    <h1 class="title">تأسيس الكيانات: من فكرة المغامرة إلى الشخصية الاعتبارية</h1>
+    <p class="subtitle">
+      قراءة توعوية متقدمة في المسار الذي يقطعه المشروع من لحظة الفكرة الأولى إلى ولادته القانونية
+      ككيان مستقل، وكيف يتحول "الغرض التجاري" من نية عابرة إلى إطار يحكم حياة الكيان بأكملها.
+    </p>
+    <div class="meta-row">
+      <span><b>التصنيف</b> · قانون الشركات وريادة الأعمال</span>
+      <span><b>المستوى</b> · توعوي / تطبيقي</span>
+      <span><b>زمن القراءة</b> · ١٤–١٨ دقيقة</span>
+    </div>
+
+    <div class="wave-box">
+      <svg viewBox="0 0 800 180" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="noiseGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#8C6FE0" stop-opacity="0.9"/>
+            <stop offset="100%" stop-color="#8C6FE0" stop-opacity="0.25"/>
+          </linearGradient>
+          <linearGradient id="signalGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#4FD8C4" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#4FD8C4" stop-opacity="1"/>
+          </linearGradient>
+        </defs>
+        <line x1="0" y1="90" x2="800" y2="90" stroke="#1E3A66" stroke-width="1"/>
+        <path d="M0,140 L20,60 L35,150 L55,45 L70,120 L90,70 L105,155 L125,50 L140,110 L160,35 L175,130 L195,80 L210,55 L230,115 L245,40 L265,125 L280,75 L300,100"
+          fill="none" stroke="url(#noiseGrad)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M300,100 C350,90 400,60 460,52 C530,43 600,38 680,34 C720,32 760,30 800,28"
+          fill="none" stroke="url(#signalGrad)" stroke-width="3.2" stroke-linecap="round"/>
+      </svg>
+      <div class="wave-caption">
+        <span class="n">IDEA — مغامرة غير مقيّدة قانونًا</span>
+        <span class="s">ENTITY — شخصية اعتبارية ثابتة الحدود</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="جدول المحتويات">
+  <div class="container">
+    <div class="toc-box">
+      <span class="toc-label">على هذه الصفحة</span>
+      <ol class="toc-list">
+        <li><a href="#intro">مقدمة: لماذا نبدأ القصة من التأسيس لا من الانتهاء؟</a></li>
+        <li><a href="#framework">الإطار المفاهيمي: الشخصية الاعتبارية ولحظة الميلاد القانوني</a></li>
+        <li><a href="#taxonomy-intro">مراحل التأسيس: أربع محطات رئيسية</a></li>
+        <li><a href="#deep-dive">تحليل معمّق لكل مرحلة</a></li>
+        <li><a href="#purpose">الغرض التجاري: من شرط الميلاد إلى سبب الانتهاء</a></li>
+        <li><a href="#forms">اختيار الشكل القانوني: معايير المسؤولية والحوكمة</a></li>
+        <li><a href="#governance">الحوكمة من اليوم الأول: بناء الإشارة داخل الكيان</a></li>
+        <li><a href="#algorithm">خوارزمية عملية لمسار التأسيس</a></li>
+        <li><a href="#lifecycle">دورة حياة الكيان الكاملة: من الميلاد إلى الانتهاء</a></li>
+        <li><a href="#conclusion">الخلاصة والتوصيات</a></li>
+        <li><a href="#references">مراجع مقترحة للتوسع</a></li>
+      </ol>
+    </div>
+  </div>
+</nav>
+
+<article>
+  <div class="container">
+
+    <section id="intro">
+      <h2 class="h"><span class="idx">٠١</span> مقدمة: لماذا نبدأ القصة من التأسيس لا من الانتهاء؟</h2>
+      <p class="lead">
+        كثيرًا ما يتعامل رواد الأعمال مع لحظة تأسيس الشركة باعتبارها إجراءً إداريًا عابرًا يفصل بين "فكرة
+        في الذهن" و"سجل تجاري في الدرج"، بينما هي في حقيقتها اللحظة التي تُصاغ فيها كل قواعد اللعبة
+        اللاحقة: من يملك، ومن يدير، وما حدود المسؤولية، وما الهدف الذي يبرر وجود الكيان أصلًا.
+      </p>
+      <p>
+        كل كيان اقتصادي يمرّ بدورة حياة كاملة تبدأ بالتأسيس وتنتهي — عاجلًا أو آجلًا — بالانحلال، سواء
+        بتحقيق الغرض الذي أُنشئ من أجله، أو بانتهاء المدة المتفق عليها في عقد التأسيس، أو لأسباب أخرى.
+        غير أن الفهم العميق لأسباب الانتهاء لا يكتمل دون فهم مواز لكيفية الميلاد: كيف تتحول <strong>مغامرة
+        فردية</strong> قائمة على فكرة وحماس، إلى <strong>شخصية اعتبارية</strong> مستقلة، لها ذمة مالية
+        وحقوق والتزامات، وغرض محدد يصبح لاحقًا أحد أهم معايير الحكم على استمرارها من عدمه.
+      </p>
+      <p>
+        يهدف هذا المقال إلى تفكيك مسار التأسيس إلى أربع مراحل رئيسية، وربطها بالإطار القانوني الذي يحكمها،
+        ثم بيان كيف أن الغرض التجاري الذي يُصاغ في اللحظة الأولى هو ذاته الخيط الذي يمتد طوال عمر الكيان،
+        وقد يكون هو نفسه سبب انتهائه حين يتحقق أو حين تنقضي مدته.
+      </p>
+
+      <div class="pillars">
+        <div class="pillar"><span class="num">٤</span><span class="lbl">محطات رئيسية لمسار التأسيس</span></div>
+        <div class="pillar"><span class="num">١</span><span class="lbl">شخصية اعتبارية جديدة عند القيد</span></div>
+        <div class="pillar"><span class="num">n</span><span class="lbl">أشكال قانونية متاحة لاختيار الكيان</span></div>
+      </div>
+    </section>
+
+    <section id="framework">
+      <h2 class="h"><span class="idx">٠٢</span> الإطار المفاهيمي: الشخصية الاعتبارية ولحظة الميلاد القانوني</h2>
+      <p>
+        في الفكر القانوني للشركات، لا يكتسب المشروع وجودًا مستقلًا عن مؤسسيه إلا من لحظة اكتمال إجراءات
+        التأسيس والقيد في السجل المختص. قبل تلك اللحظة، تبقى "الفكرة" أو "المغامرة" ملكًا شخصيًا لصاحبها،
+        يتحمل هو وحده مخاطرها ونتائجها. أما بعدها، فيظهر إلى الوجود ما يُعرف بـ<strong>الشخصية الاعتبارية
+        (Legal Personality)</strong>: كيان له اسم، وذمة مالية مستقلة، وأهلية للتعاقد والتقاضي، ومسؤولية
+        محددة الحدود وفق الشكل القانوني الذي اختير له.
+      </p>
+      <p>
+        هذا الانتقال من الفكرة الحرة إلى الكيان المقيَّد ليس تفصيلًا شكليًا؛ فهو الذي يحدد لاحقًا: من يتحمل
+        الديون عند الإخفاق، وكيف تُوزَّع الأرباح عند النجاح، ومن يملك حق اتخاذ القرار، وما الحدود التي لا
+        يجوز للكيان أن يتجاوزها في نشاطه. ولهذا فإن التأسيس ليس بداية إدارية، بل هو <strong>لحظة تأطير
+        قانوني واقتصادي</strong> تحدد شكل الكيان طوال حياته.
+      </p>
+      <blockquote>
+        الكيان الذي يُؤسَّس دون وضوح في الغرض أو الشكل القانوني أو توزيع الحصص، أشبه بسفينة تُبحر دون
+        خارطة: قد تصل، لكنها غالبًا ما تصل بخسائر كان يمكن تفاديها منذ عقد التأسيس.
+      </blockquote>
+    </section>
+
+    <section id="taxonomy-intro" class="taxonomy" style="border-top:1px solid var(--line); padding-top:44px;">
+      <div class="section-head">
+        <div class="section-label">FOUR STAGES OF FORMATION</div>
+        <h2 class="section-title">مراحل التأسيس: أربع محطات رئيسية</h2>
+        <p class="section-intro">
+          يمكن تلخيص الطريق من الفكرة إلى الكيان القانوني في أربع محطات متتابعة، لكل منها مخرجات محددة
+          يبنى عليها ما بعدها.
+        </p>
+      </div>
+
+      <div class="noise-grid">
+        <div class="noise-card">
+          <span class="tag">STAGE 01 — CONCEPTUAL</span>
+          <h3>المرحلة التصوّرية</h3>
+          <p>صياغة الفكرة في نموذج عمل واضح: ما المنتج أو الخدمة، ومن العميل، وكيف يتحقق الإيراد.</p>
+          <div class="examples"><b>المخرج:</b> نموذج عمل ودراسة جدوى أولية.</div>
+        </div>
+        <div class="noise-card">
+          <span class="tag">STAGE 02 — CONTRACTUAL</span>
+          <h3>المرحلة التعاقدية</h3>
+          <p>اتفاق الشركاء على عقد التأسيس: الغرض، الشكل القانوني، الحصص، وقواعد الإدارة والخروج.</p>
+          <div class="examples"><b>المخرج:</b> عقد تأسيس ونظام أساسي موقّع.</div>
+        </div>
+        <div class="noise-card">
+          <span class="tag">STAGE 03 — CAPITAL</span>
+          <h3>المرحلة الرأسمالية</h3>
+          <p>تحديد رأس المال وتوزيع الحصص، وسداده نقدًا أو عينًا وفق ما يشترطه الشكل القانوني المختار.</p>
+          <div class="examples"><b>المخرج:</b> رأس مال مُقرَّر ومسدَّد أو مُلتزَم به.</div>
+        </div>
+        <div class="noise-card">
+          <span class="tag">STAGE 04 — FORMAL</span>
+          <h3>المرحلة الرسمية</h3>
+          <p>القيد في السجل التجاري، الشهر، واستخراج التراخيص اللازمة لمزاولة النشاط.</p>
+          <div class="examples"><b>المخرج:</b> شخصية اعتبارية مقيّدة رسميًا.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="deep-dive">
+      <h2 class="h"><span class="idx">٠٣</span> تحليل معمّق لكل مرحلة</h2>
+
+      <h3 class="h3">١. المرحلة التصوّرية: من الحماس إلى النموذج القابل للاختبار</h3>
+      <p>
+        قبل أي إجراء قانوني، يحتاج المؤسس إلى تحويل فكرته إلى نموذج عمل يمكن اختباره: من هو العميل
+        المستهدف؟ ما المشكلة التي يحلها المنتج أو الخدمة؟ وكيف يتحول ذلك إلى تدفق نقدي مستدام؟ إغفال
+        هذه المرحلة أو تسطيحها هو أحد أكثر أسباب فشل الكيانات الناشئة شيوعًا، إذ يجد المؤسسون أنفسهم
+        بعد التأسيس القانوني أمام كيان لا يملك سوقًا حقيقية يخدمها.
+      </p>
+
+      <h3 class="h3">٢. المرحلة التعاقدية: حيث تُكتب قواعد اللعبة</h3>
+      <p>
+        عقد التأسيس هو الوثيقة التي تحكم العلاقة بين الشركاء طوال عمر الكيان. فيه يُحدَّد <strong>الغرض
+        التجاري</strong> الذي أُنشئت الشركة لأجله، والشكل القانوني، وآلية توزيع الحصص والأرباح، وصلاحيات
+        الإدارة، وشروط دخول شريك جديد أو خروج شريك قائم. أي غموض في هذه البنود يتحول لاحقًا إلى نزاع محتمل،
+        خصوصًا عند اختلاف الشركاء على تفسير الغرض أو حدود الصلاحيات.
+      </p>
+
+      <h3 class="h3">٣. المرحلة الرأسمالية: الالتزام المالي الذي يمنح الجدية</h3>
+      <p>
+        تحديد رأس المال وتوزيعه بين الشركاء ليس رقمًا شكليًا، بل هو ما يحدد نسبة كل شريك في الملكية
+        والأرباح والخسائر، وقد يحدد أيضًا حجم مسؤوليته تجاه الغير بحسب الشكل القانوني. بعض الأشكال
+        القانونية تشترط حدًا أدنى لرأس المال أو نسبة معينة تُسدَّد عند التأسيس، وهو ما يستوجب تخطيطًا
+        ماليًا دقيقًا قبل التوقيع على العقد لا بعده.
+      </p>
+
+      <h3 class="h3">٤. المرحلة الرسمية: من العقد الخاص إلى الاعتراف العام</h3>
+      <p>
+        يبقى عقد التأسيس اتفاقًا خاصًا بين أطرافه حتى يُقيَّد الكيان في السجل التجاري ويُشهَر وفق الإجراءات
+        النظامية، وعندها فقط تكتسب الشركة شخصيتها الاعتبارية في مواجهة الغير، ويصبح بإمكانها التعاقد
+        باسمها، وفتح حسابات مصرفية، واستخراج التراخيص اللازمة لمزاولة نشاطها الفعلي.
+      </p>
+    </section>
+
+    <section id="purpose">
+      <h2 class="h"><span class="idx">٠٤</span> الغرض التجاري: من شرط الميلاد إلى سبب الانتهاء</h2>
+      <p>
+        من أهم ما يجب أن يدركه المؤسس منذ اللحظة الأولى أن <strong>الغرض التجاري</strong> الذي يُكتب في
+        عقد التأسيس ليس مجرد وصف تسويقي للنشاط، بل هو الإطار القانوني الذي يحدد ما يجوز للكيان أن يفعله
+        وما لا يجوز، وهو في الوقت ذاته أحد الأسباب النظامية التي قد تنتهي بها حياة الشركة لاحقًا: فإذا
+        تحقق هذا الغرض بالكامل، أو إذا انقضت المدة المحددة في عقد التأسيس دون تجديد، فإن ذلك يُعد سببًا
+        من أسباب انقضاء الشركة وفق الأطر القانونية العامة للشركات.
+      </p>
+      <p>
+        هذا الترابط بين لحظة الميلاد ولحظة الانتهاء يجعل من صياغة الغرض التجاري مسؤولية استراتيجية لا
+        إجرائية: غرض مصاغ بضيق شديد قد يقيد الكيان عن التوسع الطبيعي لنشاطه، وغرض مصاغ بعمومية مفرطة قد
+        يثير إشكالات في الرقابة والحوكمة والمساءلة. التوازن هنا هو ما يمنح الكيان مرونة للنمو دون أن يفقد
+        وضوح هويته القانونية.
+      </p>
+      <div class="callout">
+        <div class="callout-title">PRACTICAL NOTE</div>
+        <p style="margin-bottom:0;">
+          كثير من المنازعات بين الشركاء لا تنشأ من سوء نية، بل من عقد تأسيس صيغ في عجالة، وغرض تجاري لم
+          يُراجَع منذ سنوات رغم تطوّر النشاط الفعلي للشركة بعيدًا عنه.
+        </p>
+      </div>
+    </section>
+
+    <section id="forms">
+      <h2 class="h"><span class="idx">٠٥</span> اختيار الشكل القانوني: معايير المسؤولية والحوكمة</h2>
+      <p>
+        يترتب على اختيار الشكل القانوني للكيان فروق جوهرية في حدود مسؤولية الشركاء، ومتطلبات رأس المال،
+        ومستوى الحوكمة والإفصاح المطلوب. الجدول التالي يقدّم مقارنة عامة ومبسطة بين أشكال شائعة، لأغراض
+        التوعية العامة لا كبديل عن الاستشارة القانونية المتخصصة التي تراعي التشريع النافذ في كل دولة.
+      </p>
+      <table>
+        <tr>
+          <th>الشكل القانوني</th>
+          <th>حدود المسؤولية</th>
+          <th>مستوى الحوكمة المطلوب</th>
+        </tr>
+        <tr>
+          <td>منشأة فردية</td>
+          <td>غير محدودة (ذمة مالكها)</td>
+          <td>منخفض</td>
+        </tr>
+        <tr>
+          <td>شركة أشخاص (تضامن)</td>
+          <td>غير محدودة للشركاء المتضامنين</td>
+          <td>متوسط</td>
+        </tr>
+        <tr>
+          <td>شركة ذات مسؤولية محدودة</td>
+          <td>محدودة بقيمة الحصة</td>
+          <td>متوسط إلى مرتفع</td>
+        </tr>
+        <tr>
+          <td>شركة مساهمة</td>
+          <td>محدودة بقيمة الأسهم</td>
+          <td>مرتفع (رقابة وإفصاح موسّع)</td>
+        </tr>
+      </table>
+      <p>
+        القاعدة العامة أن حدود المسؤولية المحدودة تأتي غالبًا مقابل التزامات حوكمة وإفصاح أعلى، بينما
+        تمنح الأشكال الأبسط مرونة تشغيلية أكبر مقابل مسؤولية شخصية أوسع على الشركاء.
+      </p>
+    </section>
+
+    <section id="governance">
+      <h2 class="h"><span class="idx">٠٦</span> الحوكمة من اليوم الأول: بناء الإشارة داخل الكيان</h2>
+      <p>
+        تمامًا كما يحتاج المحلل المالي إلى تصفية الضوضاء للوصول إلى الإشارة الحقيقية لأداء شركة قائمة،
+        يحتاج المؤسس إلى بناء "إشارة" واضحة منذ التأسيس: أدوار محددة، صلاحيات موثقة، وآليات لحل الخلاف
+        قبل وقوعه لا بعده. الكيانات التي تؤجل هذه القرارات إلى ما بعد النمو غالبًا ما تدفع ثمنها مضاعفًا،
+        إذ يصعب إعادة هيكلة علاقة شراكة راسخة بقدر ما يسهل تصميمها بوضوح من البداية.
+      </p>
+      <ul>
+        <li><strong>توثيق الأدوار:</strong> من يدير التشغيل اليومي، ومن يملك حق القرار الاستراتيجي.</li>
+        <li><strong>آلية حل النزاع:</strong> بند تحكيم أو توفيق يُتفق عليه قبل نشوء أي خلاف فعلي.</li>
+        <li><strong>مراجعة دورية للغرض التجاري:</strong> لضمان توافقه مع النشاط الفعلي للشركة مع نموها.</li>
+        <li><strong>فصل الذمة المالية:</strong> حسابات مصرفية وسجلات محاسبية مستقلة عن الشركاء منذ اليوم الأول.</li>
+      </ul>
+    </section>
+
+    <section id="algorithm">
+      <h2 class="h"><span class="idx">٠٧</span> خوارزمية عملية لمسار التأسيس</h2>
+      <p>
+        يمكن تلخيص المسار العملي للتأسيس في تسلسل من الخطوات المتتابعة، بحيث لا تُفتح خطوة إلا بعد اكتمال
+        شروط الخطوة التي تسبقها:
+      </p>
+      <div class="formula-box">IDEA → BUSINESS MODEL → PARTNER AGREEMENT → CAPITAL → CONTRACT → REGISTRATION → LICENSING → OPERATION</div>
+      <ol>
+        <li><strong>تحديد الفكرة ونموذج العمل</strong> واختبار جدواه الأولية مع السوق المستهدف.</li>
+        <li><strong>الاتفاق بين الشركاء</strong> على الغرض، الأدوار، وآلية اتخاذ القرار قبل توقيع أي مستند رسمي.</li>
+        <li><strong>تحديد رأس المال</strong> وتوزيع الحصص بما يتناسب مع الشكل القانوني المختار.</li>
+        <li><strong>صياغة عقد التأسيس والنظام الأساسي</strong> بدقة، مع مراجعة قانونية متخصصة.</li>
+        <li><strong>القيد في السجل التجاري والشهر</strong> وفق الإجراءات النظامية المعمول بها.</li>
+        <li><strong>استخراج التراخيص القطاعية</strong> اللازمة لمزاولة النشاط الفعلي.</li>
+        <li><strong>بدء التشغيل</strong> مع تفعيل أنظمة الحوكمة والرقابة الداخلية منذ أول معاملة.</li>
+      </ol>
+    </section>
+
+    <section id="lifecycle">
+      <h2 class="h"><span class="idx">٠٨</span> دورة حياة الكيان الكاملة: من الميلاد إلى الانتهاء</h2>
+      <p>
+        فهم التأسيس لا يكتمل دون النظر إليه كطرف أول في معادلة أكبر، طرفها الثاني هو الانتهاء. فكما أن
+        القيد في السجل التجاري يمنح الكيان وجوده القانوني، فإن انتهاء الغرض الذي أُنشئ من أجله، أو انقضاء
+        المدة المحددة في عقد تأسيسه، يُعد من الأسباب النظامية العامة لانحلاله. بين هاتين اللحظتين تمتد
+        حياة الكيان بأكملها: نموه، توسعه، وربما تعديل غرضه أو مدته باتفاق الشركاء إذا رغبوا في استمراره
+        لما بعد الأجل الأصلي.
+      </p>
+      <p>
+        النظر إلى التأسيس والانتهاء كوجهين لعملة واحدة يمنح المؤسس رؤية أكثر نضجًا: فالعقد الذي يُصاغ
+        بعناية عند الميلاد هو ذاته الذي يحدد كيف — ومتى — تنتهي حياة الكيان بأقل قدر من النزاع والخسارة،
+        سواء انتهى بتحقيق غرضه بنجاح، أو باتفاق الشركاء على تجديده والاستمرار فيه.
+      </p>
+      <div class="divider-quote">FROM BIRTH TO CLOSURE</div>
+    </section>
+
+    <section id="conclusion">
+      <h2 class="h"><span class="idx">٠٩</span> الخلاصة والتوصيات</h2>
+      <div class="summary-box">
+        <p style="margin-bottom:14px;">
+          تأسيس الكيان ليس نقطة انطلاق إدارية عابرة، بل هو اللحظة التي تُكتب فيها القواعد التي ستحكم
+          الكيان طوال حياته — بما فيها الشروط التي قد تنهي هذه الحياة لاحقًا.
+        </p>
+        <ul style="margin-bottom:0;">
+          <li>صِغ الغرض التجاري بتوازن: لا شديد الضيق ولا مفرط في العمومية.</li>
+          <li>لا تؤجل بنود الحوكمة وحل النزاع إلى ما بعد النمو.</li>
+          <li>راجع عقد التأسيس دوريًا مع نمو النشاط الفعلي للشركة.</li>
+          <li>استعن بمختص قانوني ومالي عند صياغة العقد وتحديد الشكل القانوني ورأس المال.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="references">
+      <h2 class="h"><span class="idx">١٠</span> مراجع مقترحة للتوسع</h2>
+      <ol class="refs">
+        <li>Hansmann, H., &amp; Kraakman, R. <em>The Essential Role of Organizational Law</em>. Yale Law Journal.</li>
+        <li>Easterbrook, F. H., &amp; Fischel, D. R. <em>The Economic Structure of Corporate Law</em>. Harvard University Press.</li>
+        <li>International Finance Corporation (IFC). <em>Corporate Governance Guidelines for Startups and SMEs</em>.</li>
+        <li>OECD. <em>Principles of Corporate Governance</em>.</li>
+        <li>مراجع عامة في القوانين الوطنية المنظمة للشركات ذات الصلة بكل دولة على حدة.</li>
+      </ol>
+    </section>
+
+  </div>
+</article>
+
+<footer class="site-footer">
+  <div class="f-inner">
+    <div class="footer-top">
+      <div class="footer-id">
+        <img class="footer-photo" src="data:image/jpeg;base64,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" alt="عبدالفتاح قشطي">
+        <div>
+          <div class="footer-name">عبدالفتاح قشطي</div>
+          <div class="footer-role">مطوّر نظم ورقابة مالية</div>
+          <div class="footer-brand">المنظومة الحديثة للإدارة المالية</div>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <div><span class="dot">●</span> قراءة توعوية في مراحل تأسيس الكيانات من الفكرة إلى الشخصية الاعتبارية</div>
+        <div><span class="dot">●</span> إطار متكامل يربط بين الغرض التجاري، العقد التأسيسي، والحوكمة</div>
+        <div><span class="dot">●</span> صدقة جارية وعلم مبذول مجانًا لكل الناس</div>
+      </div>
+    </div>
+    <div class="footer-rule">صدقة جارية بإذن الله على روح والدي، وعلم مبذول مجانًا لكل من ينتفع به — قراءة تحليلية عامة لا تُغني عن استشارة مالية أو قانونية متخصصة، ومن استفاد بحرفٍ منها فليدعُ لصاحبها ولوالديه بالمغفرة</div>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="العودة لأعلى الصفحة" title="العودة لأعلى الصفحة">↑</button>
+<script>
+  const backBtn = document.getElementById('back-to-top');
+  window.addEventListener('scroll', () => {
+    backBtn.classList.toggle('visible', window.scrollY > 500);
+  });
+  backBtn.addEventListener('click', () => {
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+</script>
+
+</body>
+</html>
